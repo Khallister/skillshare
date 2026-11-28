@@ -318,6 +318,20 @@
         "references/features-plugins.md": "sha256:49ed91fca1682e3c2862161b984810267765cc7fc0f620342d49ee997d61f031"
       }
     },
+    "ponytail": {
+      "source": "https://github.com/DietrichGebert/ponytail/blob/main/skills/ponytail/SKILL.md",
+      "type": "github-subdir",
+      "branch": "main",
+      "installed_at": "2026-11-28T16:02:18.768036+01:00",
+      "repo_url": "https://github.com/DietrichGebert/ponytail.git",
+      "subdir": "skills/ponytail",
+      "version": "ebd8654",
+      "tree_hash": "e8d3fa76e7ff9223a784dbd4bcfc9ff46b3fa55d",
+      "commit": "ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10",
+      "file_hashes": {
+        "SKILL.md": "sha256:9badd22a32e19cb884e46dfa8d3aae82bb81dfa5484105b8b4f0262df823a509"
+      }
+    },
     "regle": {
       "source": "https://github.com/onmax/nuxt-skills/skills/regle",
       "type": "github-subdir",
